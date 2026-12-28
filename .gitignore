@@ -5,10 +5,3 @@ coverage/
 .DS_Store
 *.log
 .env*
-!.env.example
-.exmple.html
-.txt
-.ts
-.md
-.markdown.pdf
-.pdf
